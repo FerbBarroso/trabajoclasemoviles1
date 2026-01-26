@@ -16,7 +16,7 @@ import androidx.compose.ui.unit.sp
 @Preview(showBackground = true)
 @Composable
 fun MyTextView(){
-    val myFontColor = Color.Magenta
+    val myFontColor = Color.Black
     val tamanioFuente = 40.sp
 
     Text(text = stringResource(R.string.hello_world),
