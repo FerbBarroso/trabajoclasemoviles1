@@ -2,6 +2,7 @@ package com.example.moviles.Componentes
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -35,6 +36,25 @@ fun Filas(){
             Text(text = "cuatro")
             Text(text = "cinco")
             Text(text = "seis")
+        }
+
+        Column(Modifier.width(100.dp)) {
+            Text(text = "tres")
+            Row() {
+                Box(Modifier.background(Color.Red).width(20.dp).height(20.dp)) {
+                }
+                Box(Modifier.background(Color.Blue).width(40.dp).height(20.dp)) {
+                }
+            }
+            Row() {
+                Box(Modifier.background(Color.Black).width(40.dp).height(20.dp)) {
+                }
+                Box(Modifier.background(Color.Red).width(20.dp).height(20.dp)) {
+                    Text(text = "Hi", color=Color.White)
+                    Text(text = "Bye", color=Color.Yellow)
+                }
+            }
+
         }
     }
 
