@@ -21,7 +21,6 @@ import androidx.compose.ui.unit.sp
 
 @Preview (showBackground = true)
 @Composable
-
 fun Cajas(){
     Box(
         modifier = Modifier.fillMaxSize()
