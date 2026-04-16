@@ -11,6 +11,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.moviles.Navegacion.NavManager
+import com.example.moviles.api.DogView
+import com.example.moviles.api.DogViewModel
 import com.example.moviles.listas.ListView
 import com.example.moviles.ui.theme.MovilesTheme
 
@@ -25,7 +28,8 @@ class MainActivity : ComponentActivity() {
                         name = "Android",
                         modifier = Modifier.padding(innerPadding)
                     ) */
-                    ListView()
+                    val dogViewModel = DogViewModel()
+                    DogView(dogViewModel)
                 }
             }
         }
