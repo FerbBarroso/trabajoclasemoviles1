@@ -1,6 +1,7 @@
 package com.example.moviles.api
 
 import android.util.Log
+import kotlin.math.log
 
 class API {
     private val service =
@@ -19,4 +20,19 @@ class API {
         return msg
     }
     // validación antes de eniar, consumimos, revisamos la información y la regresamos como queremos
+
+    suspend fun getListImages(raza: String) : List<String>{
+        val response = service.listaImagenesDePerrosPorRaza(raza)
+        if (response.body()?.status.equals("success")){
+            if (response.body()?.message != null){
+                for (url in response.body()?.message?: emptyList()){
+                    Log.d("Información", "url actual es $url")
+                }
+            }
+            return response.body()?.message ?: emptyList()
+        }else{
+            return emptyList<String>()
+        }
+    }
+
 }
